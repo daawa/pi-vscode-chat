@@ -1,6 +1,6 @@
 {
   "name": "pi-vscode-chat",
-  "displayName": "Pi",
+  "displayName": "π",
   "description": "Chat sidebar powered by your local pi coding agent — Copilot-like, with all pi extensions, skills, multi-agent & OpenCode",
   "version": "0.3.1",
   "type": "module",
@@ -22,7 +22,10 @@
   "engines": {
     "vscode": "^1.98.0"
   },
-  "categories": ["Chat", "Other"],
+  "categories": [
+    "Chat",
+    "Other"
+  ],
   "activationEvents": [],
   "main": "./out/extension.js",
   "contributes": {
@@ -30,7 +33,7 @@
       "activitybar": [
         {
           "id": "pi-chat",
-          "title": "Pi",
+          "title": "π",
           "icon": "$(comment-discussion)"
         }
       ]
@@ -48,7 +51,7 @@
     "viewsWelcome": [
       {
         "view": "piChat.sidebar",
-        "contents": "# Pi\nChat sidebar for your local pi coding agent.\n\n[Start session](command:piChat.newSession)\n[Select model](command:piChat.selectModel)\n[Check dependencies](command:piChat.checkDependencies)"
+        "contents": "# π\nChat sidebar for your local pi coding agent.\n\n[Start session](command:piChat.newSession)\n[Select model](command:piChat.selectModel)\n[Check dependencies](command:piChat.checkDependencies)"
       }
     ],
     "commands": [
