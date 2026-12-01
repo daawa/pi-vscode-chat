@@ -19,7 +19,6 @@ export function createHistoryRenderer({ messagesEl, state, addUserMessage, rende
         if (text.trim() || images.length) addUserMessage(text.trim(), false, images);
       } else if (m.role === 'assistant') {
         const msgEl = createElement('div', 'message assistant');
-        msgEl.appendChild(createElement('div', 'message-header', `${ICONS.sparkle}<span>Pi</span>`));
         const contentEl = createElement('div', 'message-content');
         msgEl.appendChild(contentEl);
         messagesEl.appendChild(msgEl);
@@ -74,7 +73,6 @@ export function createHistoryRenderer({ messagesEl, state, addUserMessage, rende
       } else if (m.role === 'compactionSummary' || m.role === 'branchSummary') {
         const isCompaction = m.role === 'compactionSummary';
         const msgEl = createElement('div', 'message assistant');
-        msgEl.appendChild(createElement('div', 'message-header', `${ICONS.sparkle}<span>Pi</span>`));
         const contentEl = createElement('div', 'message-content');
         const card = createElement('details', 'tool-card summary-card');
         card.open = true;

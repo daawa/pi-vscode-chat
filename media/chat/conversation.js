@@ -72,14 +72,6 @@ export function createConversation({ vscode, state, saveState }) {
     const msg = createElement("div", `message ${role}`);
     msg.dataset.msgId = id;
 
-    if (role === "assistant") {
-      const header = createElement(
-        "div",
-        "message-header",
-        `${ICONS.sparkle}<span>Pi</span>`,
-      );
-      msg.appendChild(header);
-    }
     msg.appendChild(createElement("div", "message-content"));
 
     // Pending input is not part of the delivered transcript yet. In particular,

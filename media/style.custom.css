@@ -145,18 +145,6 @@ button { font-family: var(--font); }
   padding-bottom: 4px;
 }
 
-.message-header {
-  font-size: 11px;
-  font-weight: 600;
-  color: var(--text-dim);
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  margin-bottom: 5px;
-}
-
-.message-header svg { color: var(--link); }
-
 /* ── Markdown content ── */
 
 .message-content { word-wrap: break-word; }

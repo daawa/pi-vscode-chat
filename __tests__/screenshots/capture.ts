@@ -61,9 +61,6 @@ interface Scenario {
 }
 
 function chatMessage(role: 'user' | 'assistant', content: string, opts?: { thinking?: string; tool?: { name: string; subject: string; args: string; output?: string; status?: 'running' | 'done' | 'error' } }) {
-  const icon = role === 'assistant' ? `<svg width="13" height="13" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0l1.6 5.4L15 7l-5.4 1.6L8 14 6.4 8.6 1 7l5.4-1.6L8 0zm5.5 9.5l.8 2.7 2.7.8-2.7.8-.8 2.7-.8-2.7-2.7-.8 2.7-.8.8-2.7z"/></svg>` : '';
-  const header = role === 'assistant' ? `<div class="message-header">${icon}<span>Pi</span></div>` : '';
-
   let thinkingHtml = '';
   if (opts?.thinking) {
     thinkingHtml = `
@@ -100,7 +97,6 @@ function chatMessage(role: 'user' | 'assistant', content: string, opts?: { think
 
   return `
     <div class="message ${role}">
-      ${header}
       <div class="message-content">
         ${thinkingHtml}
         ${toolHtml}
@@ -433,18 +429,6 @@ function buildFullHtml(scenarioHtml: string, opts?: { showInput?: boolean; input
       margin-bottom: 12px;
       animation: fadeIn 0.15s ease;
     }
-
-    .message-header {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-      margin-bottom: 3px;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--text-dim);
-    }
-
-    .message.user .message-header { display: none; }
 
     .message-content {
       padding-left: 0;
